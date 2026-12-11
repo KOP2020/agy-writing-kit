@@ -1,0 +1,11 @@
+{
+  "style-reminder": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/style-reminder.py",
+        "timeout": 5
+      }
+    ]
+  }
+}
