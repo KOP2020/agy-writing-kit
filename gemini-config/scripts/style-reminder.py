@@ -52,7 +52,7 @@ def main() -> None:
     initial_steps = payload.get("initialNumSteps", 0)
     conv_id = payload.get("conversationId") or ""
 
-    if invocation_num != 1 or initial_steps < MIN_STEPS or not conv_id:
+    if invocation_num != 0 or initial_steps < MIN_STEPS or not conv_id:
         print("{}")
         return
 
